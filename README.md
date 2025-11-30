@@ -20,7 +20,6 @@ I enjoy solving problems, discovering new ideas, and collaborating with others. 
   <img alt="number3" width="20" src="https://rule34.xxx/counter/3.gif">
   <img  alt="number4" width="20" src="https://rule34.xxx/counter/7.gif">
 </div>
-<br>
 
 ## 🌐 Socials:
 [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@Labhz) 
