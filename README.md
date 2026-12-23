@@ -2,18 +2,17 @@
 
 # About Me:
 <br>
-<b>Hi, I'm Hzkun!</b><br><br>
+<b>Hi Buddy</b><br><br>
 <img align="right" alt="Coding" width="200" src="https://media.tenor.com/tFXgZr2w4JkAAAAj/marija-musedash.gif">
-I’m a passionate programmer working in web development and software engineering. My interests include cyber security, reverse engineerin*, and Artificial Intelligence (AI).  
+May God have mercy on us all.
 <br><br>
 
 ### A Little More About Me:
-- 🖥️ **Tech Stack**: Web Development, Software Engineering, Cyber Security  
-- 🔍 **Interests**: Reverse Engineering, AI, Cyber Security  
-- ☕ **Hobbies**: Exploring tech, coffee, anime  
+- 🔍 **Interests**: Reverse Engineering, AI 
+- ☕ **Hobbies**: Exploring tech, coffee, movies  
 - 🎓 **Studied**: Information Technology  
 
-I enjoy solving problems, discovering new ideas, and collaborating with others. Let’s connect!
+I enjoy solving problems, discovering new ideas. Let’s connect!
 <div align="center">
   <img alt="number1" width="20" src="https://rule34.xxx/counter/1.gif">
   <img alt="number2" width="20" src="https://rule34.xxx/counter/3.gif">
@@ -23,11 +22,8 @@ I enjoy solving problems, discovering new ideas, and collaborating with others. 
 
 ## 🌐 Socials:
 [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@Labhz) 
-[![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://www.reddit.com/user/Hzkun/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)
 
 ## 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-%230175C2?style=flat-square&logo=python&logoColor=ffdd54) 
-![PHP](https://img.shields.io/badge/php-%230175C2.svg?style=flat-square&logo=php&logoColor=white) 
 ![C++](https://img.shields.io/badge/c++-%230175C2.svg?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%230175C2.svg?style=flat-square&logo=javascript&logoColor=ffdd54)  
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white)
