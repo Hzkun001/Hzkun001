@@ -1,6 +1,6 @@
 <img title="Hzkun001" src="https://komarev.com/ghpvc/?username=Hzkun&text_color=FF00FF&label=Views&color=000000&text_color=00FF00&bg_color=000000&style=flat">
 
-# 💫 About Me:
+# About Me:
 <br>
 <b>Hi, I'm Hzkun!</b><br><br>
 <img align="right" alt="Coding" width="200" src="https://media.tenor.com/tFXgZr2w4JkAAAAj/marija-musedash.gif">
