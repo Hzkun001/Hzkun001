@@ -13,7 +13,7 @@ May God have mercy on us all.
 - 🎓 **Studied**: Information Technology  
 
 I enjoy solving problems, discovering new ideas. Let’s connect!
-<div align="center">
+<div align="left">
   <img alt="number1" width="20" src="https://rule34.xxx/counter/1.gif">
   <img alt="number2" width="20" src="https://rule34.xxx/counter/3.gif">
   <img alt="number3" width="20" src="https://rule34.xxx/counter/3.gif">
