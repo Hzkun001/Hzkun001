@@ -3,7 +3,7 @@
 # About Me:
 <br>
 <b>Hi Buddy</b><br><br>
-<img align="right" alt="Coding" width="200" src="https://media.tenor.com/tFXgZr2w4JkAAAAj/marija-musedash.gif">
+<img align="right" alt="Coding" width="200" mr="2" src="https://media.tenor.com/tFXgZr2w4JkAAAAj/marija-musedash.gif">
 May God have mercy on us all.
 <br><br>
 
